@@ -4,7 +4,7 @@ Set DOMAIN below to your live address, then re-run to update canonicals and site
 import os, re, json
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))   # always run from the project root
 from links import FILES, U, convert
-DOMAIN = "https://YOUR-DOMAIN.com"   # replace with your real domain, then re-run
+DOMAIN = "https://globalpathwaystudentsconnect.online"   # replace with your real domain, then re-run
 STUDY=[("destinations/turkey/","Turkey"),("destinations/cyprus/","Cyprus"),("destinations/greece/","Greece"),("scholarships/","Scholarships"),("admissions/","Admissions")]
 WORK=[("work-abroad/turkey/","Turkey"),("work-abroad/canada/","Canada"),("work-abroad/cyprus/","Cyprus"),("work-abroad/dubai/","Dubai"),("work-abroad/united-kingdom/","United Kingdom"),("work-abroad/malaysia/","Malaysia"),("work-abroad/job-opportunities/","Job opportunities")]
 FOOT=[("destinations/","Study abroad"),("work-abroad/","Work abroad"),("admissions/","Admissions"),("services/","Our services"),("how-it-works/","How it works"),("scholarships/","Scholarships"),("about/","About us"),("student-stories/","Student & worker stories"),("faq/","FAQ"),("contact/","Contact")]

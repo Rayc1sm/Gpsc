@@ -37,7 +37,7 @@ Alternative without VS Code: run `python3 -m http.server 8000` in the folder and
 - Contact details live in `config/site-config.js`. Colours are the tokens at the top of `css/main.css`.
 
 ## Domain
-Run `python3 tools/set_domain.py https://www.yourdomain.com` and then `python3 tools/build.py`. Until then canonical links, the sitemap and share images use the placeholder `YOUR-DOMAIN.com`.
+The production domain is `https://globalpathwaystudentsconnect.online/`. Canonical URLs, Open Graph URLs, structured data, the sitemap and robots.txt are configured for this domain. The root `CNAME` file is set to `globalpathwaystudentsconnect.online`. If the domain changes, run `python3 tools/set_domain.py https://new-domain.example` and review the generated files before deployment.
 
 ## Publish to GitHub
 1. In VS Code: Source Control, Initialize Repository, commit. Then Publish Branch to a new GitHub repository (branch `main`).

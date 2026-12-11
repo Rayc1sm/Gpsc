@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /server/
 
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://globalpathwaystudentsconnect.online/sitemap.xml
